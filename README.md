@@ -1,4 +1,3 @@
-# tugas-kamus-mini-hashmap
 # Kamus Mini (Inggris - Indonesia)
 
 Tugas Mata Kuliah **Struktur Data** — Implementasi `java.util.HashMap` pada Aplikasi GUI Java.
